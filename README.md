@@ -4,7 +4,7 @@
 
 I work as a full-stack senior software developer, so my personal github is less frequently used. 
 
-I still tinker with and maintain private projects when I get free time ~ ![Repos](https://img.shields.io/badge/Repos-41_(5_public_|_36_private)-orange?logo=github)
+I still tinker with and maintain private projects when I get free time ~ ![Repos](https://img.shields.io/badge/Repos-42_(6_public_|_36_private)-orange?logo=github)
 
 Feel free to reach out to me [here](mailto:hscott1279@outlook.com?subject=[GitHub])
 
