@@ -2,10 +2,16 @@
 
 ## Welcome    
 
-I'm Hannah Scott, working as a full-time software developer, so occasionally projects might appear here. 
+I work as a full-stack senior software developer, so my personal github is less frequently used. 
 
-I recieved a BSC in Mathematics @[The University of Warwick](https://warwick.ac.uk/), June 2021. 
+I still tinker with and maintain private projects when I get free time.
 
-Feel free to connect with me [here](mailto:hscott1279@outlook.com?subject=[GitHub])
+Feel free to reach out to me [here](mailto:hscott1279@outlook.com?subject=[GitHub])
 
-Fun little project : [![Website hannah-personal.github.io](https://img.shields.io/website-up-down-green-red/https/hannah-personal.github.io.svg)](https://hannah-personal.github.io)
+---
+
+I have a BSC in Mathematics from the University of Warwick. 
+
+I specialised in Computational Mathematics with a particular interest in uniquely tiling an inifite space with squares.
+
+This was a supporting project to visualise a simpler version - infinitely tiling a space with a finite number of squares: [![Website hannah-personal.github.io](https://img.shields.io/website-up-down-green-red/https/hannah-personal.github.io.svg)](https://hannah-personal.github.io)
