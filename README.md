@@ -12,6 +12,6 @@ Feel free to reach out to me [here](mailto:hscott1279@outlook.com?subject=[GitHu
 
 I have a BSC in Mathematics from the University of Warwick. 
 
-I specialised in Computational Mathematics with a particular interest in uniquely tiling an inifite space with squares.
+I specialised in Computational Mathematics with a particular interest in uniquely tiling an infinite space with squares.
 
 This was a supporting project to visualise a simpler version - infinitely tiling a space with a finite number of squares: [![Website hannah-personal.github.io](https://img.shields.io/website-up-down-green-red/https/hannah-personal.github.io.svg)](https://hannah-personal.github.io)
