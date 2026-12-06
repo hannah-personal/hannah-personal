@@ -1,0 +1,33 @@
+name: Update repo counter
+
+on:
+  schedule:
+    - cron: '0 0 * * *'      # once a day at 00:00 UTC
+  workflow_dispatch:         # lets you run it manually
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count repos
+        env:
+          GH_TOKEN: ${{ secrets.REPO_COUNT_TOKEN }}
+        run: |
+          gh api 'user/repos?affiliation=owner&per_page=100' --paginate --jq '.[].private' > vis.txt
+          PRIV=$(grep -c true vis.txt || true)
+          PUB=$(grep -c false vis.txt || true)
+          TOTAL=$((PUB + PRIV))
+          echo "Total=$TOTAL Public=$PUB Private=$PRIV"
+          sed -i -E "s/Repos-[0-9]+_\([0-9]+_public_\|_[0-9]+_private\)/Repos-${TOTAL}_(${PUB}_public_|_${PRIV}_private)/" README.md
+          echo "TOTAL=$TOTAL" >> "$GITHUB_ENV"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git commit -am "Update repo counter ($TOTAL)" && git push)
