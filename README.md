@@ -14,4 +14,4 @@ I have a BSC in Mathematics from the University of Warwick.
 
 I specialised in Computational Mathematics with a particular interest in uniquely tiling an infinite space with squares.
 
-This was a supporting project to visualise a simpler version - infinitely tiling a space with a finite number of squares: [hannahscott.dev](hannahscott.dev)
+This was a supporting project to visualise a simpler version - infinitely tiling a space with a finite number of squares: [hannahscott.dev](https://hannahscott.dev)
